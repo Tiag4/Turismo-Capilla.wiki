@@ -10,7 +10,8 @@ El nombre del proyecto se encuentra sujeto a modificaciones a medida que se avan
 
 * **Tiago Nicolitsis**
 * **Martino Costigliolo**
-
+* **Juan Larcher**
+* **Braian Aguilera**
 ---
 
 ## 3. Descripción general del proyecto
