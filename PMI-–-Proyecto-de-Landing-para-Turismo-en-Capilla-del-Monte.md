@@ -16,11 +16,9 @@ El nombre del proyecto se encuentra sujeto a modificaciones a medida que se avan
 
 ## 3. Descripción general del proyecto
 
-El proyecto consiste en el desarrollo de una plataforma web, inicialmente planteada como una **landing page orientada a la promoción del turismo en Capilla del Monte**.
+El proyecto consiste en el desarrollo de una plataforma web orientada a la promoción del turismo en Capilla del Monte.
 
-La plataforma buscará centralizar y presentar información relevante para turistas y potenciales visitantes, facilitando el descubrimiento de atractivos, actividades, lugares de interés y otros servicios disponibles en la localidad.
-
-Debido a que el proyecto se encuentra en una etapa inicial, las características, funcionalidades y alcance definitivo podrán modificarse durante las etapas de análisis y desarrollo.
+Inicialmente planteada como una landing page, ha avanzado para incluir un **Portal Turístico** público y un **Dashboard de Gestión** privado. La plataforma busca centralizar información para turistas (atractivos, alojamientos, reservas) y permite a la Comisión de Turismo administrar la oferta disponible.
 
 ---
 
@@ -85,9 +83,10 @@ Se espera obtener los siguientes entregables durante el desarrollo:
 
 ## 9. Tecnologías
 
-Las tecnologías utilizadas aún se encuentran en proceso de definición.
+Las tecnologías utilizadas han sido definidas como:
 
-De manera preliminar, se evaluará el uso de tecnologías modernas para el desarrollo web, seleccionando aquellas que mejor se adapten a las necesidades y alcance definitivo del proyecto.
+* **Frontend (Portal y Dashboard):** React 19, Vite (SPA), React Router v7, y Tailwind CSS v4.
+* **Backend:** API REST (Java/Node) con base de datos PostgreSQL.
 
 ---
 
@@ -133,8 +132,6 @@ Debido a que el proyecto se encuentra en una etapa temprana, se identifican algu
 
 ## 12. Estado actual
 
-**Estado: Inicio del proyecto**
+**Estado: En Desarrollo (Etapa 4)**
 
-Actualmente, el equipo se encuentra en la etapa de definición y análisis inicial. Todavía se deben establecer con mayor precisión el nombre definitivo, alcance, funcionalidades, tecnologías y objetivos específicos del proyecto.
-
-Este documento representa una primera versión del PMI y será actualizado a medida que el proyecto avance.
+Actualmente, el equipo se encuentra desarrollando la plataforma. Se ha implementado la base del portal, y se está trabajando en la integración entre el Portal Público y el Dashboard Administrativo (gestión y aprobación de alojamientos).
